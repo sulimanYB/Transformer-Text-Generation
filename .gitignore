@@ -1,0 +1,30 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+.env
+
+# IDE settings
+.vscode/
+.idea/
+
+# Hugging Face cache
+.cache/
+huggingface_cache/
+
+# Model weights and checkpoints
+*.pt
+*.pth
+*.bin
+*.safetensors
+checkpoints/
+
+# Operating system files
+.DS_Store
+Thumbs.db
